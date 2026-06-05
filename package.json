@@ -1,0 +1,12 @@
+{
+  "name": "dflow-builder-commands-buildpacks-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal Node app for testing dFlow buildpack start commands",
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "start": "node wrong-entry.js"
+  }
+}
